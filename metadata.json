@@ -1,0 +1,5 @@
+{
+  "name": "BugWise AI Tracker",
+  "description": "A high-performance bug tracking system featuring AI-driven duplicate detection, automated summaries, and collaborative resolution workflows for modern dev teams.",
+  "requestFramePermissions": []
+}
